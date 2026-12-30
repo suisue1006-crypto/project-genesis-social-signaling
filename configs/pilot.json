@@ -1,0 +1,85 @@
+{
+  "stage": "phase5_pilot_b",
+  "protocol_version": "phase5_pilot_b_v1",
+  "seeds": [5201, 5202, 5203],
+  "eval_horizon": 400,
+  "held_out_scenarios": [
+    "unseen_dark_left",
+    "unseen_dark_right",
+    "unseen_north_south",
+    "unseen_moving_sun"
+  ],
+  "groups": [
+    {"name": "evolved", "weights_source": "evolved", "overrides": {}},
+    {"name": "muted_channel", "weights_source": "evolved", "overrides": {"vocal.acoustic_channel_enabled": false}},
+    {"name": "ear_reversed", "weights_source": "evolved", "overrides": {"sensors.ear_reverse": true}},
+    {"name": "decoy_call", "weights_source": "evolved", "overrides": {"vocal.decoy_call_mode": true}},
+    {"name": "evolved_no_sound", "weights_source": "evolved_no_sound", "overrides": {"vocal.acoustic_channel_enabled": false}},
+    {"name": "random_untrained", "weights_source": "random", "overrides": {}},
+    {"name": "handcrafted_social", "weights_source": "random", "overrides": {"body.policy": "handcrafted_social"}}
+  ],
+  "base_config": {
+    "model_version": "social-signaling-5.0",
+    "description": "Phase 5 Pilot A: Dual virtual creatures directly coupling photosynthetic cells to 11 spiking neurons (28 synapses).",
+    "claim_scope": "open_external_current_atp_proxy_social_signaling_phase5",
+    "seed": 5101,
+    "time": {"dt_ms": 1.0},
+    "world": {"width": 16, "height": 12, "diffusion_rate": 0.08},
+    "light": {
+      "enabled": true, "sun_enabled": true, "sun_motion": "fixed",
+      "sun_x": 4.0, "sun_y": 6.0, "sun_x2": 12.0, "sun_y2": 8.0, "sun_jump_step": 150,
+      "sun_cx": 7.5, "sun_cy": 5.5, "sun_orbit_radius": 4.0, "sun_period_steps": 1200.0,
+      "sun_phase": 0.0, "sun_amplitude": 0.90, "sun_sigma": 2.0, "peak": 1.0
+    },
+    "environment": {"ambient_light": 0.02, "initial_co2": 300.0, "initial_o2": 300.0, "env_sugar_base": 0.25},
+    "plant": {
+      "initial_sugar": 36.0, "sugar_capacity": 120.0, "solo_photo_cap": 0.14,
+      "co2_per_glucose": 6.0, "o2_per_glucose": 6.0, "env_sugar_uptake_max_per_step": 0.005
+    },
+    "cooperation": {"synergy_radius": 3.0, "synergy_photo_multiplier": 2.5},
+    "transport": {"connected": true, "sugar_channel_max_per_step": 0.04, "atp_transport_efficiency": 1.0},
+    "neuron": {
+      "count": 11, "initial_sugar": 0.40, "sugar_capacity": 1.0,
+      "max_resp_glucose_per_step": 0.03, "energy_yield_aj_per_glucose": 100000.0,
+      "initial_metabolic_aj": 5000.0, "initial_v_mV": -70.0, "death_zero_atp_steps": 25,
+      "demand_respiration": true, "respiration_atp_target_fraction": 0.85,
+      "params": {
+        "capacitancePF": 100.0, "leakConductanceNS": 5.0, "leakReversalMV": -70.0,
+        "restingPotentialMV": -70.0, "thresholdMV": -55.0, "resetPotentialMV": -70.0,
+        "refractoryMs": 2.0, "vMinMV": -150.0, "vMaxMV": 80.0,
+        "pumpRateCyclesPerMs": 12.0, "pumpChargeFCPerCycle": 1.0, "pumpEnergyCostAJPerCycle": 100.0,
+        "metabolicCapacityAJ": 10000.0, "initialMetabolicAJ": 0.0,
+        "maxAbsCurrentPA": 1000000.0, "maxMetabolicSupplyAJ": 1000000000000.0, "dtMs": 1.0
+      }
+    },
+    "synapse": {
+      "w_min_exc": 0.0, "w_max_exc": 950.0, "w_min_signed": -600.0,
+      "w_init_mean_exc": 180.0, "w_init_mean_signed": 0.0,
+      "duration_steps": 2, "release_cost_AJ": 8.0
+    },
+    "sensors": {
+      "eye_gain_pA": 1200.0, "ear_gain_pA": 1400.0,
+      "eye_sensor_cost_AJ": 12.0, "ear_sensor_cost_AJ": 8.0,
+      "eye_reverse": false, "ear_reverse": false
+    },
+    "vocal": {
+      "acoustic_channel_enabled": true, "vocal_spike_threshold": 1, "vocal_cost_AJ": 2500.0,
+      "acoustic_amplitude": 1.0, "acoustic_d_half": 4.5,
+      "decoy_call_mode": false, "decoy_x": 14, "decoy_y": 1
+    },
+    "body": {
+      "action_interval_steps": 10, "motor_cost_AJ": 100.0,
+      "policy": "neural", "start_a": [4, 6, 1], "start_b": [12, 6, 3], "finder_agent": 0
+    },
+    "dormancy": {
+      "enabled": true, "enter_reserve_fraction": 0.08, "enter_streak_steps": 10,
+      "wake_light_threshold": 0.25, "wake_cost_AJ": 400.0,
+      "sensor_gain_scale": 0.25, "sensor_cost_scale": 0.20, "pump_scale": 0.25
+    },
+    "evolution": {
+      "pop_size": 12, "n_parents": 4, "generations": 25,
+      "episode_steps": 240, "init_sigma": 220.0, "sigma_decay": 0.93, "min_sigma": 25.0
+    },
+    "closure_tolerance": 1e-6
+  }
+}

@@ -1,0 +1,14 @@
+test_11_neurons_28_synapses_mirror_symmetric (test_phase5_core.Phase5CoreTests.test_11_neurons_28_synapses_mirror_symmetric) ... ok
+test_acoustic_attenuation_mute_ear_reverse_and_decoy (test_phase5_core.Phase5CoreTests.test_acoustic_attenuation_mute_ear_reverse_and_decoy) ... ok
+test_evolve_pair_smoke_deterministic_and_closed (test_phase5_core.Phase5CoreTests.test_evolve_pair_smoke_deterministic_and_closed) ... ok
+test_handcrafted_social_reaches_sun_and_cooperates (test_phase5_core.Phase5CoreTests.test_handcrafted_social_reaches_sun_and_cooperates) ... ok
+test_narrator_read_only_and_no_sun_access (test_phase5_core.Phase5CoreTests.test_narrator_read_only_and_no_sun_access) ... ok
+test_same_cell_co2_o2_closure_and_save_roundtrip (test_phase5_core.Phase5CoreTests.test_same_cell_co2_o2_closure_and_save_roundtrip) ... ok
+test_gui_bilingual_disclaimer_toggles_and_read_only (test_phase5_gui.Phase5GuiTests.test_gui_bilingual_disclaimer_toggles_and_read_only) ... ok
+test_locked_protocol_and_certified_formal_manifest (test_phase5_protocol.Phase5ProtocolTests.test_locked_protocol_and_certified_formal_manifest) ... ok
+test_phase44_baselines_and_energy_neuron_byte_identical (test_phase5_protocol.Phase5ProtocolTests.test_phase44_baselines_and_energy_neuron_byte_identical) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.524s
+
+OK

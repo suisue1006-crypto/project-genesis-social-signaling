@@ -1,0 +1,68 @@
+{
+  "stage": "phase5_formal",
+  "protocol_version": "phase5_v1_locked",
+  "config_path": "configs/experiment.json",
+  "config_sha256_normalized": "1903c25972a290522aea1c9398b7b85a25c8891b57c6a3c8d13b902382330a44",
+  "config_sha256_file_bytes": "924e14bbdcf1b3e39069125c0745be4c545dfedbf869120e28899e147f4aa479",
+  "source_sha256": {
+    "__init__.py": "720142f02cd264e5fab3c1597f09fc4ea2f1d39352994b41bb8c650e4b9ae526",
+    "analysis.py": "6f1fb52303abf443027da9d05ffb3755bd0dbf9744b554ab4da1c234f433d592",
+    "config.py": "32add7a81c52629eb6218c07b9b520e83727146ec92494a2ee22fc89e71cd2a3",
+    "energy_neuron.py": "97a3b4e679bfb083baed56300082c7cca4ac9b905ed0adabb6fe89ca15a149a8",
+    "environment.py": "d0240a2e8a9a8fe0b933b966cd28614358beb771395dba7a6fd4f17dfc71f140",
+    "evolution.py": "5f2aa8170ffb7470e842097d826cd09264438169a06b08f670ec12b175d4fc9b",
+    "experiments.py": "0a55501eef64e8a0cfd273a6387c0f8aa801a3a230413c0a02b1e13bea45d849",
+    "gui.py": "7e254b53e03403522e3d2c51fcc0985a2b08120a16f94c8850ad031b245e4d1a",
+    "model.py": "2f88490d363ae438e1e8a8a5cac0d54d4b209863a03746b7a8ba0205c3f3c844",
+    "narrator.py": "825961409d7faff809488e85a4ee7da63eb2bc0bd77191bff8c9d06585ee45b8",
+    "scenarios.py": "40b752bdfde9ece2341c88840c406692b297e81f21485c29eff4510076859a8e"
+  },
+  "social_version": "5.0.0",
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "workers": 10,
+  "seeds": [
+    6101,
+    6102,
+    6103,
+    6104,
+    6105,
+    6106,
+    6107,
+    6108,
+    6109,
+    6110
+  ],
+  "held_out_scenarios": [
+    "unseen_dark_left",
+    "unseen_dark_right",
+    "unseen_north_south",
+    "unseen_moving_sun"
+  ],
+  "groups": [
+    "evolved",
+    "muted_channel",
+    "ear_reversed",
+    "decoy_call",
+    "evolved_no_sound",
+    "random_untrained",
+    "handcrafted_social"
+  ],
+  "certification": {
+    "expected_runs": 280,
+    "executed_runs": 280,
+    "unique_run_ids": true,
+    "ok_runs": 280,
+    "error_runs": 0,
+    "error_run_ids": [],
+    "all_current_closure_ok": true,
+    "all_historical_closure_ok": true,
+    "evolution_all_closure_ok": true,
+    "worst_eval_closure_error": 3.2782554626464844e-07,
+    "worst_evolution_closure_error": 1.2246891856193542e-07,
+    "certified": true
+  },
+  "started_utc": "2026-12-29T21:49:24Z",
+  "finished_utc": "2026-12-29T21:57:27Z",
+  "elapsed_sec": 482.76910989999305
+}

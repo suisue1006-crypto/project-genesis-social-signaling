@@ -1,0 +1,17 @@
+[project]
+name = "project-genesis-social-signaling"
+version = "5.0.0"
+description = "Virtual creatures directly coupling a photosynthetic cell to 11 conductance-based spiking neurons (CO2/O2/sugar/ATP): 10/10 independent seeds evolve vocal calling, directional phonotaxis, and cooperative synergy."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+genesis-social = "social.gui:main"
+genesis-social-experiments = "social.experiments:main"
+genesis-social-analysis = "social.analysis:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

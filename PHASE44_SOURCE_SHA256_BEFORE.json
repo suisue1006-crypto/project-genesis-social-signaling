@@ -1,0 +1,18 @@
+{
+  "recorded_at": "2026-12-29T21:37:01Z",
+  "note": "Pre-edit SHA-256 baseline of read-only Phase 4.4 sources, Phase 4.1 energy_neuron.py, and Godzilla_Growth_Diary.md",
+  "files": {
+    "phase4_4_release_candidate/phototaxis/__init__.py": "7e9acacc3c126820ce4c8bd2f936f94da0aceb2c6ef83e8a7530f72aa641f8ad",
+    "phase4_4_release_candidate/phototaxis/analysis.py": "db1c105d9390503ecd905bb6c464deffbd740bccc3acf95be6b7aa8e7d1d379e",
+    "phase4_4_release_candidate/phototaxis/config.py": "f74afc00bdda484621d6643fa2bd824dd3be1c037f6b712cd08564396ccf93c7",
+    "phase4_4_release_candidate/phototaxis/energy_neuron.py": "97a3b4e679bfb083baed56300082c7cca4ac9b905ed0adabb6fe89ca15a149a8",
+    "phase4_4_release_candidate/phototaxis/environment.py": "214ee9c451953acc0fd47dfd2d0ed10c3b32c1e7f3c56adb6d3a85904db176a4",
+    "phase4_4_release_candidate/phototaxis/experiments.py": "156e7fb42247a2d9780a1e76ae00846595c7ec35d8fa4d2d025990f1a3ac4728",
+    "phase4_4_release_candidate/phototaxis/gui.py": "f40a697742414ce81fd16bc60a1a07d6dae30c83f146c68ff66e87910571a876",
+    "phase4_4_release_candidate/phototaxis/model.py": "5e03fbdbdbf3158d967aa8234ac90cb473b839adf19eb82f5d14f4b216aae5f9",
+    "phase4_4_release_candidate/phototaxis/narrator.py": "f4c083ed878124c21e35e030b2e8df4c50784dd8e365dccd90217ab29f85e059",
+    "phase4_4_release_candidate/phototaxis/scenarios.py": "2693fb0a3a9715ff7066d1c97caed609c1d3b414d27be57ca794151b19f40db3",
+    "phase4_1_homeostasis/phototaxis/energy_neuron.py": "97a3b4e679bfb083baed56300082c7cca4ac9b905ed0adabb6fe89ca15a149a8",
+    "Godzilla_Growth_Diary.md": "31d6bc798e7b8c175284821a4bb7d77532bf5c653747223fa2ffd2962f3dfec6"
+  }
+}
